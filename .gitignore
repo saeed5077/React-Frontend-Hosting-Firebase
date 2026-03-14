@@ -1,0 +1,23 @@
+ 
+.DS_*
+*.log
+logs
+**/*.backup.*
+**/*.back.*
+
+# Firebase
+.firebase/
+
+node_modules
+bower_components
+
+*.sublime*
+
+psd
+thumb
+sketch
+
+.idea
+**/node_modules/*
+**/build/*
+**/.firebaserc
